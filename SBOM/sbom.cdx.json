@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/CPAN::Meta::Check"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-CPAN-Meta-Check",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-CPAN-Meta-Check"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.018-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "bf77373a8bf3514f9e8f7d41ec4838d9d0f4648dc50c39582a47496b8ef1fdc0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "71e0cf9ec0df0d8c9a12e530f2cd30a0c717fcae6e16441f0b57a019a29a20b4"
+        }
+      ],
+      "purl": "pkg:rpm/perl-CPAN-Meta-Check@0.018-1",
+      "type": "library",
+      "version": "0.018-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f619d2df5ea0fd91c8cf83eb54acccb5e43d9e6ec1a3f727b3d0ac15d0cf378a"
+        }
+      ],
+      "name": "CPAN-Meta-Check-0.018.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/L/LE/LEONT/CPAN-Meta-Check-0.018.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "CPAN-Meta-Check-0.018.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/CPAN::Meta::Check"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-CPAN-Meta-Check",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-CPAN-Meta-Check"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.018-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "bf77373a8bf3514f9e8f7d41ec4838d9d0f4648dc50c39582a47496b8ef1fdc0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "71e0cf9ec0df0d8c9a12e530f2cd30a0c717fcae6e16441f0b57a019a29a20b4"
+        }
+      ],
+      "purl": "pkg:rpm/perl-CPAN-Meta-Check@0.018-1",
+      "type": "library",
+      "version": "0.018-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

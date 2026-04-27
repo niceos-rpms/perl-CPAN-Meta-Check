@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "CPAN-Meta-Check-0.018.tar.gz",
+      "gost12": "d208db5451c9d8b97ebeeb15baf8b5c080447562672be19eb5c4a30ef24ba8f9",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "CPAN-Meta-Check-0.018.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/L/LE/LEONT/CPAN-Meta-Check-0.018.tar.gz",
+      "sha256": "f619d2df5ea0fd91c8cf83eb54acccb5e43d9e6ec1a3f727b3d0ac15d0cf378a",
+      "size": 14398,
+      "token": "https://cpan.metacpan.org/authors/id/L/LE/LEONT/CPAN-Meta-Check-0.018.tar.gz",
+      "wanted": "CPAN-Meta-Check-0.018.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-CPAN-Meta-Check",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.018-1",
+    "name": "perl-CPAN-Meta-Check",
+    "release": "1",
+    "version": "0.018"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-CPAN-Meta-Check.spec",
+    "gost12": "b90f78f0cf34566c487a88247e7cc02cd2d6d47dfd2647284109780be1f39e6b",
+    "preprocessed_sha256": "7daadd2534b7e84f73b23462826259f4682a3a95779fb8e5e3699e2d5274e43f",
+    "sha256": "bf77373a8bf3514f9e8f7d41ec4838d9d0f4648dc50c39582a47496b8ef1fdc0"
+  }
+}
